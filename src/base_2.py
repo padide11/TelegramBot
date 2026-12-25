@@ -1,0 +1,3 @@
+TOKEN = "9201816470:AAGh0auaWSZLmgOMOsWzdNCYfmhj9NQ7ido"
+
+API = "508db85c7ecf02cfb23a8a232e6fa4ca"
